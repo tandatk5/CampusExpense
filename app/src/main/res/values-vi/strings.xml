@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">CampusExpense</string>
+
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="username">Tên đăng nhập</string>
+    <string name="password">Mật khẩu</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+
+    <string name="login_title">Chào mừng đến Campus Expense!</string>
+    <string name="login_subtitle">Đăng nhập để quản lý chi tiêu</string>
+    <string name="register_title">Tạo tài khoản</string>
+    <string name="register_subtitle">Bắt đầu quản lý chi tiêu</string>
+
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="dont_have_account">Chưa có tài khoản?</string>
+    <string name="already_have_account">Đã có tài khoản?</string>
+    <string name="sign_up_here">Đăng ký</string>
+    <string name="sign_in_here">Đăng nhập</string>
+
+    <string name="error_empty_username">Vui lòng nhập tên đăng nhập</string>
+    <string name="error_empty_password">Vui lòng nhập mật khẩu</string>
+    <string name="error_password_length">Mật khẩu phải từ 6 ký tự</string>
+    <string name="error_password_mismatch">Mật khẩu không khớp</string>
+    <string name="error_username_exists">Tên đăng nhập đã tồn tại</string>
+    <string name="error_invalid_credentials">Sai tên đăng nhập hoặc mật khẩu</string>
+
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="register_success">Đăng ký thành công!</string>
+
+    <string name="welcome">Xin chào</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="logged_in_message">Bạn đã đăng nhập</string>
+    <string name="register_failed">Đăng ký thất bại</string>
+    <string name="status_registering">Đang đăng ký...</string>
+    <string name="status_logging_in">Đang đăng nhập...</string>
+    <string name="change_avatar">Đổi ảnh</string>
+    <string name="avatar_image">Ảnh đại diện</string>
+    <string name="avatar_updated">Đã cập nhật ảnh đại diện</string>
+    <string name="home_welcome_placeholder">Xin chào</string>
+    <string name="home_welcome_back">Chào mừng trở lại!</string>
+    <string name="home_welcome_user">Xin chào, %1$s</string>
+    <string name="total_expense_this_month">Tổng chi tháng này</string>
+    <string name="budget_title">Ngân sách</string>
+    <string name="budget_amount_label">Ngân sách: %1$s</string>
+    <string name="no_budget_this_month">Chưa có ngân sách cho tháng này</string>
+    <string name="quick_stats_title">Thống kê nhanh</string>
+    <string name="transactions_label">Giao dịch</string>
+    <string name="avg_per_day_label">TB/ngày</string>
+    <string name="monthly_summary_title">Tổng kết tháng</string>
+    <string name="total_budget_label">Tổng ngân sách</string>
+    <string name="spent_label">Đã chi</string>
+    <string name="remaining_label">Còn lại</string>
+    <string name="unknown_category">Không xác định</string>
+    <string name="change_language">Đổi ngôn ngữ</string>
+    <string name="language_switched_en">Switched to English</string>
+    <string name="language_switched_vi">Đã chuyển sang Tiếng Việt</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_transactions">Giao dịch</string>
+    <string name="nav_add">Thêm</string>
+    <string name="nav_budget">Ngân sách</string>
+    <string name="nav_account">Tài khoản</string>
+    <string name="hello_blank_fragment">Xin chào</string>
+    <string name="manage_categories">Quản lý danh mục</string>
+    <string name="edit">sửa</string>
+    <string name="delete">xóa</string>
+    <string name="category_updated">Đã cập nhật danh mục</string>
+
+    <!-- Category -->
+
+    <string name="Add_category">Thêm danh mục</string>
+    <string name="category_name">Tên danh mục</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete_category">Xóa danh mục</string>
+    <string name="confirm_delete_category">Bạn có chắc muốn xóa danh mục này?</string>
+    <string name="error_empty_category_name">Vui lòng nhập tên danh mục</string>
+    <string name="category_added">Đã thêm danh mục</string>
+    <string name="category_deleted">Đã xóa danh mục</string>
+    <string name="budget_management">Quản lý ngân sách</string>
+    <string name="budget_subtitle">Đói cho sạch, rách cho thơm!</string>
+    <string name="no_budget">Không có ngân sách</string>
+    <string name="delete_budget">Xóa ngân sách</string>
+    <string name="confirm_delete_budget">Xác nhận xóa ngân sách</string>
+    <string name="budget_deleted">Đã xóa ngân sách</string>
+    <string name="nav_expense">Chi tiêu</string>
+    <string name="total_expense">Tổng chi tiêu</string>
+    <string name="no_expenses">Chưa có chi tiêu</string>
+    <string name="expense_management">Quản lý chi tiêu</string>
+    <string name="select_date">Chọn ngày</string>
+    <string name="spent">Đã chi</string>
+
+    <string name="tab_by_category">Theo danh mục</string>
+    <string name="tab_by_date">Theo ngày</string>
+    <string name="transaction_count">Số giao dịch</string>
+    <string name="all_categories">Tất cả danh mục</string>
+    <string name="expense_title">Chi tiêu: %1$s</string>
+    <string name="no_transactions">Chưa có giao dịch</string>
+    <string name="transactions">giao dịch</string>
+    <string name="over_budget">Vượt %.0f%%</string>
+    <string name="today">Hôm nay</string>
+    <string name="yesterday">Hôm qua</string>
+    <string name="delete_expense">Xóa chi tiêu</string>
+    <string name="confirm_delete_expense">Bạn có chắc muốn xóa khoản chi này?</string>
+    <string name="expense_added">Đã thêm khoản chi</string>
+    <string name="expense_updated">Đã cập nhật khoản chi</string>
+    <string name="expense_deleted">Đã xóa khoản chi</string>
+</resources>
+
