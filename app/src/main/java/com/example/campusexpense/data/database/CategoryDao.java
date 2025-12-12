@@ -18,8 +18,10 @@ public interface CategoryDao {
     void update(Category category);
     @Delete
     void delete(Category category);
-    @Query("SELECT * FROM categories ORDER BY name ASC")
-    List<Category> getAll();
+    @Query("SELECT * FROM categories WHERE userId = :userId ORDER BY name ASC")
+    List<Category> getAll(int userId);
     @Query("SELECT * FROM categories WHERE id = :id LIMIT 1")
     Category getById(int id);
+    
+
 }

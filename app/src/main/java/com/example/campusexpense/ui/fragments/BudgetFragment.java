@@ -143,7 +143,7 @@ public class BudgetFragment extends Fragment {
     }
     private void showAddDialog() {
         categoryList.clear();
-        categoryList.addAll(categoryDao.getAll());
+        categoryList.addAll(categoryDao.getAll(currentUserId));
 
         if (categoryList.isEmpty()) {
             Toast.makeText(requireContext(), "Please add categories first", Toast.LENGTH_SHORT).show();
@@ -199,7 +199,7 @@ public class BudgetFragment extends Fragment {
 
     private void showEditDialog(Budget budget) {
         categoryList.clear();
-        categoryList.addAll(categoryDao.getAll());
+        categoryList.addAll(categoryDao.getAll(currentUserId));
 
         AlertDialog.Builder builder = new AlertDialog.Builder(requireContext());
         View dialogView = LayoutInflater.from(requireContext()).inflate(R.layout.dialog_budget, null);

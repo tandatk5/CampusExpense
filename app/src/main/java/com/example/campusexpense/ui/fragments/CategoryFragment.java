@@ -1,6 +1,7 @@
 package com.example.campusexpense.ui.fragments;
 
 import android.app.AlertDialog;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.LayoutInflater;
@@ -36,6 +37,8 @@ public class CategoryFragment extends Fragment {
     private UserDao userDao;
     private TextView emptyView;
     private CategoryDao categoryDao;
+    private SharedPreferences sharedPreferences;
+    private int currentUserId;
 
     @Nullable
     @Override
@@ -46,6 +49,9 @@ public class CategoryFragment extends Fragment {
         emptyView = view.findViewById(R.id.emptyView);
         AppDatabase appDatabase = AppDatabase.getInstance(requireContext());
         categoryDao = appDatabase.categoryDao();
+
+        sharedPreferences = requireActivity().getSharedPreferences("user_prefs", 0);
+        currentUserId = sharedPreferences.getInt("userId", -1);
 
         categories = new ArrayList<>();
         adapter = new CategoryRecyclerAdapter(categories, this::showEditDialog, this::showDeleteDialog);
@@ -72,7 +78,7 @@ public class CategoryFragment extends Fragment {
                         Toast.LENGTH_SHORT).show();
                 return;
             }
-            Category category = new Category(name);
+            Category category = new Category(name, currentUserId);
             categoryDao.insert(category);
             refreshList();
             dialog.dismiss();
@@ -84,7 +90,7 @@ public class CategoryFragment extends Fragment {
     }
     private void refreshList() {
         categories.clear();
-        categories.addAll(categoryDao.getAll());
+        categories.addAll(categoryDao.getAll(currentUserId));
         adapter.notifyDataSetChanged();
 
         if (categories.isEmpty()) {
